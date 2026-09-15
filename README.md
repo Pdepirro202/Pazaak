@@ -1,2 +1,2 @@
 # Pazaak
-Card images for pazaak
+An image repository for Pazaak card assets.
